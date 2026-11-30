@@ -15,45 +15,94 @@ import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
 
 def importrule_url = GlobalVariable.lc_url + '/ImportRule'
 
 WebUI.navigateToUrl(importrule_url)
 
 WebUI.uploadFile(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input_Upload an XML file here_button_long'), 
-    'D:\\OC\\Libre\\RuleFiles\\STDiscrepancyNoteAction.xml')
+    'C:\\OC\\Libre\\RuleFiles\\LCDiscrepancyNoteAction_20210626.xml')
 
 WebUI.click(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input__button_long'))
+
+WebUI.waitForPageLoad(1)
 
 WebUI.verifyTextPresent('Congratulations', false)
 
 WebUI.click(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input__button_long'))
 
 WebUI.acceptAlert(FailureHandling.STOP_ON_FAILURE)
+
+WebUI.waitForPageLoad(5)
+
+WebUI.verifyTextPresent('successfully', false)
+
+WebUI.navigateToUrl(importrule_url)
+
+WebUI.uploadFile(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input_Upload an XML file here_button_long'), 
+    'C:\\OC\\Libre\\RuleFiles\\LCEMailAction_20210626.xml')
+
+WebUI.click(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input__button_long'))
+
+WebUI.waitForPageLoad(1)
+
+WebUI.verifyTextPresent('Congratulations', false)
+
+WebUI.click(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input__button_long'))
+
+WebUI.acceptAlert(FailureHandling.STOP_ON_FAILURE)
+
+WebUI.waitForPageLoad(2)
+
+WebUI.verifyTextPresent('successfully', false)
+
+WebUI.navigateToUrl(importrule_url)
+
+WebUI.uploadFile(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input_Upload an XML file here_button_long'), 
+    'C:\\OC\\Libre\\RuleFiles\\LCEventAction_20210626.xml')
+
+WebUI.click(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input__button_long'))
+
+WebUI.waitForPageLoad(1)
+
+WebUI.verifyTextPresent('Congratulations', false)
+
+WebUI.click(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input__button_long'))
+
+WebUI.acceptAlert(FailureHandling.STOP_ON_FAILURE)
+
+WebUI.waitForPageLoad(2)
 
 WebUI.verifyTextPresent('Rule Assignment(s) were uploaded ', false)
 
 WebUI.navigateToUrl(importrule_url)
 
 WebUI.uploadFile(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input_Upload an XML file here_button_long'), 
-    'D:\\OC\\Libre\\RuleFiles\\STEMailAction.xml')
+    'C:\\OC\\Libre\\RuleFiles\\LCInsertAction_20210626.xml')
 
 WebUI.click(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input__button_long'))
+
+WebUI.waitForPageLoad(1)
 
 WebUI.verifyTextPresent('Congratulations', false)
 
 WebUI.click(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input__button_long'))
 
 WebUI.acceptAlert(FailureHandling.STOP_ON_FAILURE)
+
+WebUI.waitForPageLoad(2)
 
 WebUI.verifyTextPresent('Rule Assignment(s) were uploaded ', false)
 
 WebUI.navigateToUrl(importrule_url)
 
 WebUI.uploadFile(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input_Upload an XML file here_button_long'), 
-    'D:\\OC\\Libre\\RuleFiles\\STEventAction.xml')
+    'C:\\OC\\Libre\\RuleFiles\\LCShowHideAction_20210626.xml')
 
 WebUI.click(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input__button_long'))
+
+WebUI.waitForPageLoad(1)
 
 WebUI.verifyTextPresent('Congratulations', false)
 
@@ -61,34 +110,7 @@ WebUI.click(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input
 
 WebUI.acceptAlert(FailureHandling.STOP_ON_FAILURE)
 
-WebUI.verifyTextPresent('Rule Assignment(s) were uploaded ', false)
-
-WebUI.navigateToUrl(importrule_url)
-
-WebUI.uploadFile(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input_Upload an XML file here_button_long'), 
-    'D:\\OC\\Libre\\RuleFiles\\STInsertAction.xml')
-
-WebUI.click(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input__button_long'))
-
-WebUI.verifyTextPresent('Congratulations', false)
-
-WebUI.click(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input__button_long'))
-
-WebUI.acceptAlert(FailureHandling.STOP_ON_FAILURE)
+WebUI.waitForPageLoad(2)
 
 WebUI.verifyTextPresent('Rule Assignment(s) were uploaded ', false)
 
-WebUI.navigateToUrl(importrule_url)
-
-WebUI.uploadFile(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input_Upload an XML file here_button_long'), 
-    'D:\\OC\\Libre\\RuleFiles\\STShowHideAction.xml')
-
-WebUI.click(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input__button_long'))
-
-WebUI.verifyTextPresent('Congratulations', false)
-
-WebUI.click(findTestObject('Object Repository/UploadRules/Page_OpenClinica/input__button_long'))
-
-WebUI.acceptAlert(FailureHandling.STOP_ON_FAILURE)
-
-WebUI.verifyTextPresent('Rule Assignment(s) were uploaded ', false)

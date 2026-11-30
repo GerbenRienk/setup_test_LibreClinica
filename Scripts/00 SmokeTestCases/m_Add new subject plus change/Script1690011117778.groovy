@@ -29,7 +29,7 @@ WebUI.setText(findTestObject('Object Repository/Page_LibreClinica/input_Study Su
 
 WebUI.setText(findTestObject('Object Repository/Page_LibreClinica/input_Person ID_uniqueIdentifier'), 'ST_Pers' + seq_nr)
 
-WebUI.setText(findTestObject('Object Repository/Page_LibreClinica/input_Enrollment Date_enrollmentDate'), '01-Feb-2020')
+WebUI.setText(findTestObject('Object Repository/Page_LibreClinica/input_Enrollment Date_enrollmentDate'), '01-Feb-2024')
 
 WebUI.selectOptionByValue(findTestObject('Object Repository/Page_LibreClinica/select_-Select-                            _ab37e3'), 
     'm', true)
@@ -81,7 +81,7 @@ WebUI.click(findTestObject('Object Repository/Page_LibreClinica/a_Study Subject 
 
 WebUI.click(findTestObject('Object Repository/Page_LibreClinica/a_Global Subject Record'))
 
-WebUI.verifyTextPresent('03-Feb-2020', false)
+WebUI.verifyTextPresent('03-Feb-2024', false)
 
 WebUI.verifyTextPresent('ST_B_Pers' + seq_nr, false)
 
